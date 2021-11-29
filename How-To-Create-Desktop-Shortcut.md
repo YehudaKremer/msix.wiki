@@ -40,7 +40,7 @@ void main() {
 ```
 in this code update your app name and the .lnk file name 
 
-And that is, this function will copy the .lnk file to the use desktop only the first time the app will open (usually after the msix is finish installing)
+And that is, this function will copy the .lnk file to the user desktop, only the first time the app will open (usually after the msix is finish installing)
 
 TA DA:
 ![image](https://user-images.githubusercontent.com/946652/143944264-ff8e2eb8-4a8c-4e1d-a050-9d5c675d24d8.png)
